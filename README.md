@@ -2,6 +2,11 @@
 
 Real-time driver drowsiness detection using CNN + MediaPipe facial landmarks, built with Streamlit.
 
+![Streamlit](https://img.shields.io/badge/Streamlit-1.45-FF4B4B)
+![TensorFlow](https://img.shields.io/badge/TensorFlow-2.16-orange)
+![MediaPipe](https://img.shields.io/badge/MediaPipe-0.10-0097A7)
+![OpenCV](https://img.shields.io/badge/OpenCV-4.11-5C3EE8)
+
 ## How It Works
 
 1. MediaPipe detects 468 facial landmarks in real-time
